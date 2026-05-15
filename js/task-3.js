@@ -1,4 +1,4 @@
-function sortByDescendingFriendCount(users) {
+const sortByDescendingFriendCount = (users) => {
   return users.toSorted((x, y) => y.friends.length - x.friends.length);
 }
 
